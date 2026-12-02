@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "WordWise",
+    "slug": "wordwise-vocabulary-builder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.drewtech.wordwise",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
