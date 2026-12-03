@@ -8,7 +8,7 @@
     "android": {
       "package": "com.drewtech.wordwise",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/icon.png",
+        "foregroundImage": "./assets/icon(2).png",
         "backgroundColor": "#ffffff"
       }
     },
